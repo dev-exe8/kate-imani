@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kate Imani's Portfolio 👑</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&family=Lora:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="floating-decorations">
+        <div class="floating-item item1">🍞</div>
+        <div class="floating-item item2">📐</div>
+        <div class="floating-item item3">🎨</div>
+        <div class="floating-item item4">✏️</div>
+        <div class="floating-item item5">🥖</div>
+        <div class="floating-item item6">➗</div>
+        <div class="floating-item item7">✨</div>
+        <div class="floating-item item8">🎵</div>
+        <div class="floating-item item9">💖</div>
+        <div class="floating-item item10">⭐</div>
+        <div class="floating-item item11">💫</div>
+        <div class="floating-item item12">🌟</div>
+        <div class="floating-item item13">∫</div>
+        <div class="floating-item item14">Σ</div>
+        <div class="floating-item item15">π</div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Kate Imani 💖</div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About Me</a></li>
+                <li><a href="#passions" class="nav-link">Passions</a></li>
+                <li><a href="#favorites" class="nav-link">My Loaf</a></li>
+                <li><a href="#creator" class="nav-link">Creator</a></li>
+            </ul>
+            <div class="nav-controls">
+                <select id="theme-select" class="theme-select">
+                    <option value="wine-red-light">Wine Red Light</option>
+                    <option value="wine-red-dark">Wine Red Dark</option>
+                    <option value="loaf-theme">Loaf Theme</option>
+                    <option value="vanilla-theme">Vanilla Theme</option>
+                    <option value="matcha-theme">Matcha Theme</option>
+                    <option value="afrobeats-theme">Afrobeats Theme</option>
+                    <option value="crocs-theme">Crocs Theme</option>
+                    <option value="princess-theme">Princess Theme</option>
+                    <option value="hibiscus-theme">Hibiscus Theme</option>
+                    <option value="ocean-breeze-theme">Ocean Breeze</option>
+                    <option value="math-monochromatic">Math Monochromatic</option>
+                </select>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title fade-in">Hi, I'm <span class="kate-name">Kate Imani</span> 👑</h1>
+                <p class="hero-subtitle fade-in-delay">Graphic Designer 🎨 | Math Enthusiast 📐 | Extrovert ✨</p>
+                <div class="hero-buttons fade-in-delay-2">
+                    <a href="#about" class="btn btn-primary">Get to know me</a>
+                </div>
+            </div>
+            <div class="hero-image fade-in-delay">
+                <img src="530914105_3090550304437514_8830664418905104605_n.jpg" alt="Kate Imani" class="profile-photo photo-animation">
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title scroll-animate">A Little About Me</h2>
+            <div class="about-content">
+                <div class="about-text scroll-animate">
+                    <p>Habari! My name is Kate Imani, and I'm so happy you're here! Born on March 8th, I'm a kind-hearted soul with a lot of charm and a little bit of beautiful weirdness. Being the last born means I've mastered the art of delegation... to myself, when it comes to chores! But I love to travel and explore the world, making new friends and memories wherever I go. I'm a true extrovert, so connecting with people fills my heart with so much joy.</p>
+                </div>
+                <div class="about-details-grid scroll-animate">
+                    <div class="detail-card">
+                        <div class="card-icon">👑</div>
+                        <h4>A True Princess</h4>
+                        <p>I adore decorating bows and love the simple pleasures in life. My heart has a special soft spot for my Princess panties.</p>
+                    </div>
+                    <div class="detail-card">
+                        <div class="card-icon">👟</div>
+                        <h4>My Go-To Shoe</h4>
+                        <p>I'm a Crocs kind of girl! Comfort and style, all in one. Perfect for all my adventures.</p>
+                    </div>
+                    <div class="detail-card">
+                        <div class="card-icon">🎨</div>
+                        <h4>My Colors</h4>
+                        <p>My favorite colors are the warm, rich tones of wine red, brown, and white. They feel like home.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="passions" id="passions">
+        <div class="container">
+            <h2 class="section-title scroll-animate">My Passions</h2>
+            <div class="tab-container">
+                <div class="tabs">
+                    <button class="tab-button active" data-tab="tab-design">Graphics Design</button>
+                    <button class="tab-button" data-tab="tab-math">Mathematics</button>
+                    <button class="tab-button" data-tab="tab-dance">Dancing</button>
+                </div>
+                <div id="tab-design" class="tab-content active">
+                    <div class="passion-grid">
+                        <div class="passion-item">
+                            <i class="fas fa-pen-nib"></i>
+                            <h4>Logo Design</h4>
+                            <p>I love creating unique logos that tell a story and capture a brand's essence.</p>
+                        </div>
+                        <div class="passion-item">
+                            <i class="fas fa-vector-square"></i>
+                            <h4>Illustration</h4>
+                            <p>Bringing ideas to life through vibrant and imaginative digital art.</p>
+                        </div>
+                        <div class="passion-item">
+                            <i class="fas fa-paint-roller"></i>
+                            <h4>Branding</h4>
+                            <p>Building a complete visual identity for a business, from concept to reality.</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="tab-math" class="tab-content">
+                    <div class="passion-grid">
+                        <div class="passion-item">
+                            <i class="fas fa-infinity"></i>
+                            <h4>Calculus</h4>
+                            <p>Exploring the elegant logic of numbers and the patterns that govern the universe.</p>
+                        </div>
+                        <div class="passion-item">
+                            <i class="fas fa-square-root-alt"></i>
+                            <h4>Algebra</h4>
+                            <p>Solving complex puzzles with numbers and logic, a true mental workout!</p>
+                        </div>
+                        <div class="passion-item">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Statistics</h4>
+                            <p>Finding beautiful, meaningful stories hidden within data.</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="tab-dance" class="tab-content">
+                    <div class="passion-grid">
+                        <div class="passion-item">
+                            <i class="fas fa-drum"></i>
+                            <h4>Afrobeats</h4>
+                            <p>The rhythm that makes my soul dance! There's nothing like feeling the beat of Afrobeats. My favorite artist is Rema and my favorite song is Soundgasm.</p>
+                        </div>
+                        <div class="passion-item">
+                            <i class="fas fa-microphone"></i>
+                            <h4>Choreography</h4>
+                            <p>Creating my own dance routines is a way for me to express myself and feel truly free.</p>
+                        </div>
+                        <div class="passion-item">
+                            <i class="fas fa-music"></i>
+                            <h4>Musicality</h4>
+                            <p>I love connecting with the music and letting it guide my body. It's my favorite form of expression.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="favorites" id="favorites">
+        <div class="container">
+            <h2 class="section-title scroll-animate">My Loaf & Simple Pleasures</h2>
+            <div class="favorites-grid">
+                <div class="favorite-card scroll-animate">
+                    <div class="card-icon">🥔</div>
+                    <h3>Potatoes</h3>
+                    <p>I extremely love potatoes! They are the ultimate comfort food, whether they're fried, roasted, or mashed. A simple joy that brings me so much happiness.</p>
+                </div>
+                <div class="favorite-card scroll-animate">
+                    <div class="card-icon">🍞</div>
+                    <h3>Coconut Bread</h3>
+                    <p>There's nothing quite like the sweet, fragrant taste of coconut bread. It's a little slice of heaven that reminds me of warmth and happiness.</p>
+                </div>
+                <div class="favorite-card scroll-animate">
+                    <div class="card-icon">🌸</div>
+                    <h3>Flowers</h3>
+                    <p>I'm charmed by orchards, tulips, and hibiscus. Their vibrant colors and delicate beauty never fail to brighten my day.</p>
+                </div>
+                <div class="favorite-card scroll-animate">
+                    <div class="card-icon">🍦</div>
+                    <h3>Vanilla</h3>
+                    <p>From ice cream to candles, the warm, comforting scent of vanilla is one of my favorite things in the world. It's a simple pleasure that makes everything feel a little bit cozier.</p>
+                </div>
+                <div class="favorite-card scroll-animate">
+                    <div class="card-icon">🥥</div>
+                    <h3>Coconuts</h3>
+                    <p>I absolutely love coconuts! The fresh taste and tropical vibe remind me of beautiful beaches and happy memories.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="creator" id="creator">
+        <div class="container">
+            <h2 class="section-title scroll-animate">About the Creator</h2>
+            <div class="creator-content">
+                <div class="creator-text scroll-animate">
+                    <p>My name is Devan Audi, and I created this portfolio website for my dear friend, Kate. I am a passionate programmer who loves to bring ideas to life through code. Building this site was a joy, as it allowed me to combine my technical skills with my creative side.</p>
+                    <p>I believe that technology and art can coexist beautifully, and this project is a testament to that. I hope you enjoy the portfolio as much as I enjoyed building it!</p>
+                    <a href="https://www.instagram.com/amy_l.a.s.e/" class="btn btn-primary social-btn" target="_blank">View My Instagram</a>
+                </div>
+                <div class="creator-photos scroll-animate">
+                    <img src="528915851_1629848307996124_8708556763018653031_n.jpg" alt="Devan Audi" class="creator-photo">
+                    <img src="528847368_1424577595503018_8071841719342286240_n.jpg" alt="Devan Audi" class="creator-photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="thank-you" id="thank-you">
+        <div class="container">
+            <div class="thank-you-content scroll-animate">
+                <div class="thank-you-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h2 class="section-title">Thank You! ✨</h2>
+                <p class="thank-you-text">Thank you for taking the time to get to know me! I hope you enjoyed learning about my passions for graphics design, mathematics, and dancing. Keep creating, keep dreaming, and remember that every day is a new opportunity to make something beautiful!</p>
+                <p class="bible-verse">"God is within her, she will not fall; God will help her at break of day." - Psalms 46:5 NIV</p>
+                <div class="social-links">
+                    <div class="social-item">
+                        <i class="fas fa-paint-brush"></i>
+                        <span>Keep Designing</span>
+                    </div>
+                    <div class="social-item">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Keep Calculating</span>
+                    </div>
+                    <div class="social-item">
+                        <i class="fas fa-star"></i>
+                        <span>Keep Shining</span>
+                    </div>
+                </div>
+                <a href="https://www.instagram.com/ima4mi_/" class="btn btn-secondary return-btn" target="_blank">View Kate's Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Kate Imani. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
